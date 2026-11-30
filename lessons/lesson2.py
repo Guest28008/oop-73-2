@@ -75,10 +75,10 @@ class C(A):
         print("C")
 
 
-class D(C, B):
-    def action(self):
-        super().action()
-        print("D")
+# class D(C, B):
+#     def action(self):
+#         super().action()
+#         print("D")
 
 
 test_obj = D()
