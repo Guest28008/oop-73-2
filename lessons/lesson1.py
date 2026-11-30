@@ -14,10 +14,10 @@ class Hero:
         print(f"{self.hero_name} base action!!")
 
 # Объект на основе класса
-kirito = Hero("Kirito", 100, 1000)
-asuna = Hero("Asuna", 101, 1002)
-my_str = "text"
-my_int = 123
+# kirito = Hero("Kirito", 100, 1000)
+# asuna = Hero("Asuna", 101, 1002)
+# my_str = "text"
+# my_int = 123
 
 # print(type(my_str))
 # print(type(kirito))
