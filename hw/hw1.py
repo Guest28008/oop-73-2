@@ -1,9 +1,9 @@
 class Hero:
-    def __init__(self, name, lvl, hp, strenght):
+    def __init__(self, name, lvl, hp, strength):
         self.hero_name = name
         self.hero_lvl = lvl
         self.hero_hp = hp
-        self.hero_strength = strenght
+        self.hero_strength = strength
 
     def greet(self):
         print(f"Hi, I'm {self.hero_name}, my lvl is {self.hero_lvl}!")
