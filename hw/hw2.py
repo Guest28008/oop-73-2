@@ -18,7 +18,6 @@ class Hero:
         self.hero_hp += 10
         self.hero_strength += 100
 
-
 class Warrior(Hero):
      def __init__(self, name, lvl, hp, strength, stamina):
         super().__init__(name, lvl, hp, strength)
