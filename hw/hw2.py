@@ -78,7 +78,7 @@ else:
     print()
 
     if choice == enemy_choice:
-        print("Draw")
+        print('Draw')
     elif beats[choice] == enemy_choice:
         print(f"{player.hero_name} win!")
     else:
