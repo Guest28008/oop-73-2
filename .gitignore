@@ -1,7 +1,4 @@
 .idea
-.venv
 venv
 __pycache__
-.main.py
-lessons
-
+main.py
